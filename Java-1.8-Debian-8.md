@@ -3,7 +3,7 @@ Step 1: Adding Jessie-backports to apt config
 
 Add the following lines to /etc/apt/sources.list
 
-# jessie-backports allows newer software to be installed
+## jessie-backports allows newer software to be installed
 deb http://http.us.debian.org/debian/ jessie-backports main
 deb-src http://http.us.debian.org/debian/ jessie-backports main
 
